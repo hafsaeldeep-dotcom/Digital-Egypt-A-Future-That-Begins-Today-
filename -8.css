@@ -1,0 +1,97 @@
+
+  body {
+    font-size: 15pt;
+    background-color:lightblue;
+
+}
+h1{
+    text-align: center;
+    color:white;
+}
+hr{
+    color:green;
+}
+h2{
+    color:green;
+    text-align: right;
+    text-align: center;
+    
+}
+p{
+    color: cadetblue;
+    text-align:right;
+}
+header{
+    background-color:lightblue;
+      background: linear-gradient(135deg, #DDA0DD, #00d4ff);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            background-image:url("73.jpg");
+}
+li{
+  text-align:left;
+}
+ul{
+  
+  color:red;
+  text-align:right;
+}
+.navber{
+    background-color: #007bff;
+    padding:10px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+  /* أضيفي هذا الجزء لتنسيق شريط التنقل */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+    direction: rtl;
+}
+
+@media (max-width: 600px) {
+    .buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* تحديث خط الأزرار ليدعم العربية */
+.btn {
+    font-family: 'Cairo', sans-serif;
+    /* باقي الخصائص كما هي */
+}
+.btn {
+    font-family: 'Cairo', sans-serif; /* مثال */
+    /* باقي الخصائص */
+}.buttons {
+    display: flex;
+    flex-wrap: wrap; /* للأجهزة الصغيرة */
+    gap: 10px; /* مسافة بين الأزرار */
+    justify-content: center; /* لتوسيط الأزرار */
+    margin: 20px 0;
+    direction: rtl; /* لأن المحتوى بالعربية */
+}
+
+/* إذا أردت الأزرار بعرض كامل في الشاشات الصغيرة */
+@media (max-width: 600px) {
+    .buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+  
